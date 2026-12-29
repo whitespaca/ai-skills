@@ -1,17 +1,21 @@
 # 글쓰기와 콘텐츠 운영
 
-[전체 목차](../README.md) · [저장소별 색인](README.md) · 게시물 8편
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md) · 게시물 12편
 
-중국어로 글을 쓰는 사람들이 기획, 자료 조사, 교정, 시각화, 채널 운영을 어떤 순서로 연결하는지 살펴본다.
+글감 선정부터 채널별 발행까지의 작업 순서를 살펴본다. 중국어와 일본어, 튀르키예어 글에서 어색한 표현과 의미 변화를 찾는 사례도 다룬다.
 
-- [글감 선정에서 발표 자료까지 이어지는 일곱 단계](#pipeline)
-- [중국어 콘텐츠 제작자가 추천한 열 가지와 먼저 써 볼 다섯 가지](#starter)
-- [한 제품을 깊게 이해하려면 과거와 경쟁사를 함께 본다](#khazix)
-- [문장을 고치기 전에 점검 보고서부터 받는 이유](#tone)
-- [X 단문과 장문, 위챗, 샤오훙수에 맞춰 다시 구성하기](#channels)
-- [블로그에서 직접 만든 스킬이 유용했던 순간](#blog)
-- [검색어를 고른 뒤 실제 방문 데이터로 다시 검토하기](#seo)
-- [열 단계에 등장한 도구는 아홉 개였다](#feedback)
+- [글감 선정에서 발표 자료까지 이어지는 일곱 단계](#pipeline) · 중국어
+- [중국어 콘텐츠 제작자가 추천한 열 가지와 먼저 써 볼 다섯 가지](#starter) · 중국어
+- [한 제품을 깊게 이해하려면 과거와 경쟁사를 함께 본다](#khazix) · 중국어
+- [문장을 고치기 전에 점검 보고서부터 받는 이유](#tone) · 중국어
+- [X 단문과 장문, 위챗, 샤오훙수에 맞춰 다시 구성하기](#channels) · 중국어
+- [블로그에서 직접 만든 스킬이 유용했던 순간](#blog) · 중국어
+- [검색어를 고른 뒤 실제 방문 데이터로 다시 검토하기](#seo) · 중국어
+- [열 단계에 등장한 도구는 아홉 개였다](#feedback) · 중국어
+- [첫 줄에 할 일을 쓰고 설명은 다섯 단계 안에 끝내기](#short-answers) · 스페인어
+- [상투적인 화면과 글을 다듬는 데 쓰는 스킬 열다섯 가지](#editing-list) · 영어
+- [문법은 맞아도 영어 번역처럼 읽히는 튀르키예어 고치기](#turkish) · 튀르키예어
+- [일본어를 읽기 쉽게 다듬으면서 의미가 바뀐 곳 찾기](#yomiyasu) · 일본어
 
 ---
 
@@ -148,10 +152,70 @@ X에서 짧게 답하거나 연재 일정을 잡을 때는 [x-skills](https://gi
 
 ---
 
+<a id="short-answers"></a>
+
+## 첫 줄에 할 일을 쓰고 설명은 다섯 단계 안에 끝내기
+
+[@midudev · X 원문](https://x.com/midudev/status/2098427672439222506) · 2026-09-12 · TwStalker
+
+스페인어 원문 중 “Primera línea = la acción”
+
+[I Have ADHD](https://github.com/ayghri/i-have-adhd)는 에이전트의 설명 방식에 세 가지 규칙을 적용한다. 첫 줄에 곧바로 할 일을 쓴다. 절차에는 번호를 붙이고 다섯 단계 안에 정리한다. 서론과 의미 없이 분량을 늘리는 말을 덜어 낸다. Claude Code, Cursor, Codex, OpenCode 등에서 쓸 수 있다.
+
+---
+
+<a id="editing-list"></a>
+
+## 상투적인 화면과 글을 다듬는 데 쓰는 스킬 열다섯 가지
+
+[@RoundtableSpace · X 원문](https://x.com/RoundtableSpace/status/2093318933151658245) · 2026-08-28 · TwStalker
+
+영어 원문 중 “15 FREE SKILLS THAT KILL AI SLOP”
+
+원글은 AI가 만든 결과물에서 흔한 표현을 줄이는 데 쓸 도구 열다섯 가지를 모았다.
+
+| 용도 | 소개된 도구 |
+| --- | --- |
+| 디자인 기준과 화면 검토 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [Awesome Design MD](https://github.com/VoltAgent/awesome-design-md), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [DESIGN.md](https://github.com/google-labs-code/stitch-skills), [Hallmark](https://github.com/Nutlope/hallmark) |
+| 코드 구조 설명과 시각화 | [Understand Anything](https://github.com/KnowifyLab/Understand-Anything), [Frontend Slides](https://github.com/zarazhangrui/frontend-slides), [Diagram Design](https://github.com/cathrynlavery/diagram-design), [Archify](https://github.com/tt-a1i/archify) |
+| 문장 교정과 답변 순서, 말투 | [Humanizer](https://github.com/blader/humanizer), [I Have ADHD](https://github.com/ayghri/i-have-adhd), [Stop Slop](https://github.com/hardikpandya/stop-slop), [Answer First](https://github.com/charlie947/answer-first), [Voiceprint](https://github.com/charlie947/voiceprint) |
+
+> **편집자 확인**　원글에는 이름과 배포 링크가 열거돼 있다. 용도에 따라 세 묶음으로 나누고 원본 저장소를 연결했다. Understand Anything은 기존 Egonex-AI 경로에서 이동했다.
+
+---
+
+<a id="turkish"></a>
+
+## 문법은 맞아도 영어 번역처럼 읽히는 튀르키예어 고치기
+
+[@oguzhankayancom · X 원문](https://x.com/oguzhankayancom/status/2098747525859610749) · 2026-09-12 · TwStalker
+
+튀르키예어 원문 중 “İngilizceden çevrilmiş gibi kokuyor”
+
+언어 모델이 쓴 튀르키예어는 문법에 맞더라도 영어식 문장 구조와 어색한 동사 선택 때문에 번역투가 남는다. 소프트웨어 서비스의 안내 문구와 과장된 마케팅 문장에서 자주 보이는 문제다.
+
+이런 표현을 튀르키예어 어법에 맞게 고치려고 [Turkish Native](https://github.com/oguzhankayan/turkish-native)를 만들었다. 공개할 때 표현 유형 48가지와 평가 사례 72개, 실제 사용 예시를 함께 담았다.
+
+---
+
+<a id="yomiyasu"></a>
+
+## 일본어를 읽기 쉽게 다듬으면서 의미가 바뀐 곳 찾기
+
+[@oga_aiichiro · X 원문](https://x.com/oga_aiichiro/status/2112295222403121325) · 2026-10-20 · TwStalker
+
+일본어 원문 중 “読みやすく直したときに起こる意味のずれ”
+
+AI가 쓴 일본어를 교정하는 [yomiyasu](https://github.com/nanaism/yomiyasu) 2.1.0을 공개했다. 읽기 편하게 고치는 과정에서 원래 뜻이 달라지는 부분을 이전보다 더 많이 찾도록 개선했다. 평소 쓰던 문장으로 시험해 보길 권한다.
+
+> **편집자 확인**　저장소는 기술 문서, 사양서, PR 설명 등을 예로 든다. 부자연스러운 비유와 주어·서술어 관계 등을 살피고 수정 전후의 차이를 검토하는 절차가 있다.
+
+---
+
 ## 직접 써 볼 요청 예시
 
 아래는 이 문서를 위해 작성한 예시다.
 
 > 이 초안에서 근거 없는 주장, 같은 형태로 반복되는 문장, 뜻이 모호한 표현을 각각 표시해 줘. 원문을 남기고 수정 제안을 옆에 적어 줘. 내가 고른 문장만 나중에 고칠 수 있도록 번호를 붙여 줘.
 
-[전체 목차](../README.md) · [저장소별 색인](README.md)
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md)

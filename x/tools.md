@@ -1,17 +1,23 @@
 # 스킬 찾기와 관리
 
-[전체 목차](../README.md) · [저장소별 색인](README.md) · 게시물 8편
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md) · 게시물 14편
 
 추천 묶음을 살펴본 뒤 필요한 항목을 고르고, 로컬 목록을 관리하거나 직접 만든 스킬을 나누는 방법을 다룬다.
 
-- [처음 설치한 다섯 가지를 어떻게 나눠 썼나](#first-kit)
-- [콘텐츠 제작부터 인터랙션까지 빈자리를 채우는 네 가지](#four-gaps)
-- [여러 코딩 도구에서 같은 스킬을 설치하려면](#skills-cli)
-- [목록이 너무 길어지면 실행 계획부터 살펴본다](#aas)
-- [지금 필요한 스킬만 고르는 VibeSkills](#vibeskills)
-- [반복하던 절차를 배포 가능한 스킬로 만들기](#qiaomu)
-- [4월 25일에 고른 개발·발표·마케팅 프로젝트 열 가지](#april-picks)
-- [MCP 도구의 사용법이 실제 버전과 어긋날 때](#mcp)
+- [처음 설치한 다섯 가지를 어떻게 나눠 썼나](#first-kit) · 중국어
+- [콘텐츠 제작부터 인터랙션까지 빈자리를 채우는 네 가지](#four-gaps) · 중국어
+- [여러 코딩 도구에서 같은 스킬을 설치하려면](#skills-cli) · 중국어
+- [목록이 너무 길어지면 실행 계획부터 살펴본다](#aas) · 중국어
+- [지금 필요한 스킬만 고르는 VibeSkills](#vibeskills) · 중국어
+- [반복하던 절차를 배포 가능한 스킬로 만들기](#qiaomu) · 중국어
+- [4월 25일에 고른 개발·발표·마케팅 프로젝트 열 가지](#april-picks) · 중국어
+- [MCP 도구의 사용법이 실제 버전과 어긋날 때](#mcp) · 중국어
+- [프로젝트를 시작할 때 참고할 저장소 다섯 곳](#five-starters) · 스페인어
+- [지금 저장소에 맞는 자동화 후보를 찾는 방법](#setup) · 스페인어
+- [서비스 개발팀이 제공하는 스킬을 열 가지 용도로 나누기](#official-skills) · 일본어
+- [인기 저장소 열 곳에서 실제로 가져올 수 있는 것](#catalogs) · 프랑스어
+- [여러 코딩 도구의 기록에서 반복 작업을 찾아 스킬로 만들기](#beacon) · 일본어
+- [스킬 지시문을 고친 뒤 실제로 나아졌는지 평가하기](#skillopt) · 영어
 
 ---
 
@@ -140,10 +146,124 @@ Tasks는 오래 걸리는 요청을 맡겨 두고 다른 작업을 계속하게 
 
 ---
 
+<a id="five-starters"></a>
+
+## 프로젝트를 시작할 때 참고할 저장소 다섯 곳
+
+[@OchoaLabs · X 원문](https://x.com/OchoaLabs/status/2131700368530678053) · 2026-12-12 · TwStalker
+
+스페인어 원문 중 “Estos son 5 repositorios”
+
+새 프로젝트에 쓸 에이전트를 직접 구성하려면 먼저 다른 사람이 만든 예시를 열어 보는 게 좋다. 같은 GitHub 저장소라도 꺼내 쓸 수 있는 부분이 다르다.
+
+| 찾고 있는 것 | 글쓴이가 추천한 저장소 |
+| --- | --- |
+| 직무별 역할 | [Agency Agents](https://github.com/msitarzewski/agency-agents)에서 개발, 디자인, 영업, 제품 기획, 고객 지원 같은 역할을 고른다. |
+| 필요한 개발 기능만 골라 설치 | [Agents](https://github.com/wshobson/agents)에서 언어별 개발, 코드 검토, 인프라, 테스트 관련 플러그인을 찾는다. |
+| 부서별 업무 절차 | [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins)는 영업, 마케팅, 재무, 법무, 고객 지원, 데이터 분석을 나눠 놓았다. |
+| 동작하는 예제 | [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts)로 Slack 봇이나 고객 지원 에이전트의 내부 구성을 살펴본다. |
+| 소프트웨어 개발 순서 | [Agent Skills](https://github.com/addyosmani/agent-skills)에서 명세 작성부터 테스트와 배포까지 필요한 단계를 고른다. |
+
+내가 먼저 볼 곳은 Quickstarts다. 직접 실행해 보고 어떤 구성이 효과적인지 파악한 다음 내 프로젝트에 맞춰 바꾸기 좋다.
+
+---
+
+<a id="setup"></a>
+
+## 지금 저장소에 맞는 자동화 후보를 찾는 방법
+
+[@santtiagom_ · X 원문](https://x.com/santtiagom_/status/2059772784264228975) · 2026-05-28 · TwStalker
+
+스페인어 원문 중 “detecta frameworks y dependencias”
+
+Claude Code를 처음 쓴다면 프로젝트에 어떤 자동화가 필요한지 파악하는 것부터 시작해 보자. [Claude Code Setup](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md)은 저장소를 읽고 프레임워크와 의존성을 파악한 뒤 훅, 스킬, MCP 서버, 하위 에이전트로 나눠 후보를 제시한다. 같은 기술 스택을 쓰는 프로젝트에서 흔히 자동화하는 일이 뭔지 이해하는 데 시간을 아낄 수 있다.
+
+> **편집자 확인**　[추천에 사용하는 스킬](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md)에서 후보를 선정하는 기준을 읽을 수 있다.
+
+---
+
+<a id="official-skills"></a>
+
+## 서비스 개발팀이 제공하는 스킬을 열 가지 용도로 나누기
+
+[@SuguruKun_ai · X 원문](https://x.com/SuguruKun_ai/status/2050424990940684716) · 2026-05-02 · TwStalker
+
+일본어 원문 중 “公式提供スキル”
+
+공개 스킬을 고를 때는 해당 도구를 만드는 팀이 제공하는 자료부터 살펴본다. 내가 정리한 열 가지 용도는 다음과 같다.
+
+| 용도 | 원글에서 고른 자료 |
+| --- | --- |
+| 스킬 작성 | [skill-creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md)로 호출 조건과 지시문을 다듬는다. |
+| 문서 편집 | [Anthropic Skills](https://github.com/anthropics/skills)의 pptx, docx, xlsx, pdf를 파일에 맞춰 쓴다. |
+| MCP 서버 제작 | [mcp-builder](https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md)로 설계, 구현, 테스트를 진행한다. |
+| 결제 연동 | [Stripe Best Practices](https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md)에서 SDK 통합 방식을 찾는다. |
+| Next.js 개발 | [next-best-practices의 이전 저장소](https://github.com/vercel-labs/next-skills)에서 프레임워크 사용 지침이 어디로 옮겨졌는지 확인한다. |
+| 서버리스 개발 | [Workers Best Practices](https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md)로 Workers와 데이터 저장소를 연결한다. |
+| Gemini 연동 | [gemini-api-dev](https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md)로 API 사용법을 살핀다. |
+| SNS 게시 준비 | [Typefully](https://github.com/typefully/agent-skills/blob/main/skills/typefully/SKILL.md)로 형식을 고르고 이미지를 넣어 초안을 만든다. |
+| 코드 기반 영상 | [Remotion Skills](https://github.com/remotion-dev/skills)로 영상 구성과 렌더링을 다룬다. |
+| 외부 서비스 연결 | [Composio](https://github.com/ComposioHQ/composio/blob/next/skills/composio/SKILL.md)로 필요한 앱을 연결한다. |
+
+내가 특히 자주 쓰는 세 가지는 스킬을 직접 만들 때의 skill-creator, 매일 초안을 준비할 때의 Typefully, 사내 도구를 연결할 때의 mcp-builder다.
+
+> **편집자 확인**　Vercel은 next-best-practices의 참고 지식을 Next.js 내장 문서와 에이전트 지침으로 옮겼다. 현재 별도로 설치할 수 있는 스킬은 [Next.js의 skills 디렉터리](https://github.com/vercel/next.js/tree/canary/skills)에서 확인한다.
+
+---
+
+<a id="catalogs"></a>
+
+## 인기 저장소 열 곳에서 실제로 가져올 수 있는 것
+
+[@Chlowcr9 · X 원문](https://x.com/Chlowcr9/status/2089291147734581299) · 2026-08-17 · TwStalker
+
+프랑스어 원문 중 “collections de skills, plugins pour agents et catalogues”
+
+GitHub에서 스킬을 찾다 보면 개별 스킬과 플러그인 묶음, 검색용 목록, 디자인 앱이 함께 나온다. 게시 당시 관심을 많이 받은 열 곳을 용도별로 살펴봤다.
+
+- **작업 도구** — [Open Design](https://github.com/nexu-io/open-design)은 프로토타입과 발표 자료 등 시각 결과물을 만드는 앱이다. [Agent Skills](https://github.com/addyosmani/agent-skills)는 명세, 구현, 성능 점검, 출시 과정에 맞춘 개발 절차를 모았다.
+- **생태계별 목록** — [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills)는 여러 에이전트에서 쓸 자료를, [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills)는 OpenClaw 등록 항목을 분류한다. [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code)는 명령과 훅, 설정 사례까지 다룬다.
+- **선택과 구성** — [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills)는 로컬 목록에서 작업에 필요한 후보를 고른다. [Agents](https://github.com/wshobson/agents)는 개발 플러그인을 제공하고, [Awesome Copilot](https://github.com/github/awesome-copilot)은 Copilot용 지침과 에이전트, 워크플로를 모은다.
+- **전문 작업** — [Humanizer](https://github.com/blader/humanizer)는 영어 문장의 과장과 반복을 살핀다. [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)는 과학 계산과 시각화에 쓸 수 있는 자료를 모았다.
+
+목록에 함께 실려 있어도 각 항목의 언어, 이용 조건, 필요한 외부 서비스가 다르다. 설치할 항목을 개별적으로 살펴보길 권한다.
+
+---
+
+<a id="beacon"></a>
+
+## 여러 코딩 도구의 기록에서 반복 작업을 찾아 스킬로 만들기
+
+[@sumika45379 · X 원문](https://x.com/sumika45379/status/2115783215143403611) · 2026-10-29 · TwStalker
+
+일본어 원문 중 “くり返す作業を見つけてスキル化”
+
+Cursor에서 문제를 해결한 과정이 Claude Code나 Codex로 자동 전달되지는 않았다. [Beacon](https://github.com/Asymptote-Labs/agent-beacon)은 지시, 도구 호출, 파일 변경을 검색할 수 있게 기록한다. 한 도구에서 작업을 멈췄을 때 다른 도구가 직전 기록을 찾아 이어 갈 수 있다.
+
+시연에서는 개발 서버 시작, 화면 캡처, 공개까지 반복하던 순서를 스킬 하나로 정리했다. 이미 설치한 스킬도 사용 기록을 보고 남겨 둘 것, 합칠 것, 정리할 것으로 나눈다.
+
+> **편집자 확인**　기록에 프로젝트 지시와 파일 정보가 들어갈 수 있다. 적용 전에 수집할 프로젝트와 저장 위치를 정한다.
+
+---
+
+<a id="skillopt"></a>
+
+## 스킬 지시문을 고친 뒤 실제로 나아졌는지 평가하기
+
+[@oliviscusAI · X 원문](https://x.com/oliviscusAI/status/2079247143802687744) · 2026-07-21 · TwStalker
+
+영어 원문 중 “an optimizer evaluates the output”
+
+[SkillOpt](https://github.com/microsoft/SkillOpt)는 스킬을 수정할 때 감으로 개선 여부를 판단하는 수고를 덜어 준다. 기본 모델이 같은 유형의 과제를 풀면 별도의 최적화 모델이 성공한 과정과 실패한 과정을 비교한다. 차이를 단서로 지시문을 고쳐 보고, 평가 점수가 나아지지 않으면 변경을 채택하지 않는다.
+
+> **편집자 확인**　글에서 강조한 모델 간 재사용 효과는 과제와 평가 환경에 따라 달라진다. 실제로 쓸 입력 중 일부는 수정 과정에서 빼 두고 마지막 비교에 쓰는 편이 좋다.
+
+---
+
 ## 직접 써 볼 요청 예시
 
 아래는 이 문서를 위해 작성한 예시다.
 
 > 최근 세 번의 코드 리뷰에서 내가 반복한 지시를 찾아 공통 단계만 뽑아 줘. 기존 스킬과 겹치는지 먼저 확인하고, 새로 만들 필요가 있으면 적용할 예시 두 개와 적용하면 안 되는 예시 두 개를 작성해 줘. 파일은 아직 바꾸지 마.
 
-[전체 목차](../README.md) · [저장소별 색인](README.md)
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md)

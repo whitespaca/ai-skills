@@ -1,17 +1,21 @@
 # 문서와 지식 관리
 
-[전체 목차](../README.md) · [저장소별 색인](README.md) · 게시물 8편
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md) · 게시물 12편
 
 파일 형식에 따라 도구를 고르는 방법과 읽은 자료를 다음 작업에서 다시 쓸 수 있게 정리하는 방법을 다룬다.
 
-- [사무 업무에 자주 쓰는 스킬 열 가지](#ten)
-- [수집·정리·작성·전달과 두 가지 유지보수 작업](#workflow)
-- [여덟 개 정보원에서 관심 분야의 소식을 모으기](#news)
-- [검색만으로 부족한 웹 작업을 브라우저에 맡기기](#access)
-- [Obsidian에서 편집할 수 있는 마인드맵](#canvas)
-- [인물과 사건을 연결해 역사 공부하기](#history)
-- [한 주제를 여러 관점에서 검토하는 원탁 토론](#roundtable)
-- [자연어로 iOS 단축어 만들기](#shortcuts)
+- [사무 업무에 자주 쓰는 스킬 열 가지](#ten) · 중국어
+- [수집·정리·작성·전달과 두 가지 유지보수 작업](#workflow) · 중국어
+- [여덟 개 정보원에서 관심 분야의 소식을 모으기](#news) · 중국어
+- [검색만으로 부족한 웹 작업을 브라우저에 맡기기](#access) · 중국어
+- [Obsidian에서 편집할 수 있는 마인드맵](#canvas) · 중국어
+- [인물과 사건을 연결해 역사 공부하기](#history) · 중국어
+- [한 주제를 여러 관점에서 검토하는 원탁 토론](#roundtable) · 중국어
+- [자연어로 iOS 단축어 만들기](#shortcuts) · 중국어
+- [개발부터 법무까지 일곱 팀의 업무에 맞춘 도구 모음](#teams) · 영어
+- [프로젝트를 시작할 때 참고할 Anthropic 저장소 일곱 곳](#anthropic-seven) · 일본어
+- [독일 법무 스킬을 가상 사건 기록으로 시험하기](#test-files) · 독일어
+- [팀의 작업 방식과 예시를 Notion 페이지 한 장에 담기](#notion) · 영어
 
 ---
 
@@ -145,10 +149,86 @@
 
 ---
 
+<a id="teams"></a>
+
+## 개발부터 법무까지 일곱 팀의 업무에 맞춘 도구 모음
+
+[@cyrilXBT · X 원문](https://x.com/cyrilXBT/status/2098652326248493447) · 2026-09-12 · TwStalker
+
+영어 원문 중 “Every department, installable”
+
+부서마다 자주 하는 일을 기준으로 Claude에서 사용할 도구를 정리했다.
+
+| 팀 | 담당 작업과 도구 |
+| --- | --- |
+| 개발 | [Superpowers](https://github.com/obra/superpowers)로 개발 절차를 잡고 [Context7](https://github.com/upstash/context7)으로 문서를 찾는다. [Anthropic Skills](https://github.com/anthropics/skills)의 skill-creator, mcp-builder, webapp-testing과 [Claude-Mem](https://github.com/thedotmack/claude-mem)도 목록에 넣었다. |
+| 디자인 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Transitions](https://github.com/Jakubantalik/transitions.dev)와 Anthropic의 frontend-design, web-artifacts-builder, brand-guidelines를 조합한다. |
+| 마케팅 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills)로 광고 문구, 검색 최적화, 잠재 고객을 모을 자료와 캠페인을 준비한다. |
+| 소셜 미디어 | [Social Media Skills](https://github.com/charlie947/social-media-skills)로 게시물과 릴스, 썸네일을 만들고 콘텐츠 운영을 관리한다. |
+| 재무 | [Finance](https://claude.com/marketplace/plugins/finance)에서 재무제표 작성과 계정 대사, 감사 준비를 다룬다. |
+| 소규모 사업 운영 | [Small Business](https://claude.com/marketplace/plugins/small-business)에서 현금 흐름과 급여, 청구서 업무를 다룬다. |
+| 법무 | [Legal](https://claude.com/marketplace/plugins/legal)에서 계약서와 비밀유지계약 검토, 규정 준수 업무를 다룬다. |
+
+---
+
+<a id="anthropic-seven"></a>
+
+## 프로젝트를 시작할 때 참고할 Anthropic 저장소 일곱 곳
+
+[@edosan_ai · X 원문](https://x.com/edosan_ai/status/2126833798805586189) · 2026-11-29 · TwStalker
+
+일본어 원문 중 “自分のプロジェクトにそのまま使える7つ”
+
+Claude를 처음 설정할 때 이미 공개된 작업 사례 중 내 업무와 가까운 것을 골라 본다.
+
+1. [Claude Code Playground](https://github.com/anthropics/claude-code-playground)에서 훅과 CLAUDE.md, 작업 절차를 살펴본다.
+2. [Skills](https://github.com/anthropics/skills)에서 Word, PDF, 발표 자료와 Excel 파일을 다루는 지침을 찾는다.
+3. [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official)에서 Telegram 같은 외부 서비스와 연결할 플러그인을 고른다.
+4. [Launch Your Agent](https://github.com/anthropics/launch-your-agent)에서 만들고 싶은 도구에 관한 질문에 답해 전용 에이전트를 구성하고 일정을 설정한다.
+5. [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins)에서 영업, 마케팅, 재무, 법무 등 직무별 플러그인을 찾는다.
+6. [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts)의 고객 지원 봇과 재무 데이터 분석 예제를 내 프로젝트에 맞게 바꾼다.
+7. [Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)로 지시문 작성법을 연습한다.
+
+나라면 네 번째를 먼저 시험해 보겠다.
+
+> **편집자 확인**　공개된 코드로 에이전트를 배포하거나 일정을 실행할 때는 연결할 서비스의 계정 요건과 사용료를 따로 확인해야 한다.
+
+---
+
+<a id="test-files"></a>
+
+## 독일 법무 스킬을 가상 사건 기록으로 시험하기
+
+[@Klotzkette · X 원문](https://x.com/Klotzkette/status/2060391897919635842) · 2026-05-30 · TwStalker
+
+독일어 원문 중 “mit Testakten zuhauf”
+
+[독일 법무용 플러그인과 스킬](https://github.com/Klotzkette/claude-fuer-deutsches-recht)을 공개하면서 실습용 사건 기록도 여럿 넣었다. 실제 업무에서 만날 법한 까다로운 상황을 가상으로 만들었고 정해진 모범 답안은 없다. 각자 쓰는 AI가 자료에서 어떤 쟁점을 찾아내고 어떻게 처리하는지 시험해 볼 수 있다.
+
+이어지는 글에서는 이웃 간 분쟁, 공동주택 관리, 독일연구재단 연구비 신청 등에 쓸 수 있는 자료를 소개한다.
+
+---
+
+<a id="notion"></a>
+
+## 팀의 작업 방식과 예시를 Notion 페이지 한 장에 담기
+
+[@NotionHQ · X 원문](https://x.com/NotionHQ/status/2090500028393726026) · 2026-08-21 · Thread Reader
+
+영어 원문 중 “Add your process, examples, references, and preferred format”
+
+팀에서 잘 마무리한 작업 하나를 골라 Notion 에이전트에게 스킬로 정리해 달라고 한다. 스킬 페이지에 진행 순서와 예시, 참고 자료, 원하는 결과 형식을 적는다. 다른 페이지처럼 공유하면 동료들이 같은 절차를 쓰면서 함께 개선할 수 있다.
+
+자동 사용을 켜면 에이전트가 작업에 맞는 스킬을 고른다. Notion에서 원본을 관리하면서 데스크톱 앱을 통해 SKILL.md와 승인한 첨부 파일을 받아 Claude Code나 Codex, Cursor 등에서도 쓸 수 있다.
+
+> **편집자 확인**　[Notion의 스킬 관리 안내](https://www.notion.com/help/create-and-manage-skills)에서 공유와 내보내기 설정을 확인할 수 있다.
+
+---
+
 ## 직접 써 볼 요청 예시
 
 아래는 이 문서를 위해 작성한 예시다.
 
 > 회의 전사문에서 결정된 사항, 아직 의견이 갈리는 사항, 담당자와 기한을 분리해 줘. 각 항목에 근거 발언의 시각을 붙이고 담당자가 명시되지 않은 곳은 미정으로 남겨 줘. 공유 전 검토용 Markdown으로만 작성해 줘.
 
-[전체 목차](../README.md) · [저장소별 색인](README.md)
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md)

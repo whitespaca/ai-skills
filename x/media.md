@@ -1,15 +1,18 @@
 # 영상과 3D
 
-[전체 목차](../README.md) · [저장소별 색인](README.md) · 게시물 6편
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md) · 게시물 9편
 
 녹화한 영상을 편집하는 작업, 새 장면을 설계하는 작업, 3D 에셋을 내보내는 작업을 구분해서 볼 수 있다.
 
-- [제품 데모 한 편을 기준으로 본 영상 도구 열 가지](#demo)
-- [세로 화면으로 찍은 1인 설명 영상 편집](#vertical)
-- [장면을 묘사하는 말보다 카메라와 동작을 먼저 정하기](#seedance)
-- [Blender에서 모델링부터 게임 엔진 내보내기까지](#blender)
-- [Hermes에서 ComfyUI 작업 흐름을 다시 쓰기](#comfyui)
-- [종이 팝업북 하나를 웹 장면과 영상에 함께 쓰기](#papercraft)
+- [제품 데모 한 편을 기준으로 본 영상 도구 열 가지](#demo) · 중국어
+- [세로 화면으로 찍은 1인 설명 영상 편집](#vertical) · 중국어
+- [장면을 묘사하는 말보다 카메라와 동작을 먼저 정하기](#seedance) · 중국어
+- [Blender에서 모델링부터 게임 엔진 내보내기까지](#blender) · 중국어
+- [Hermes에서 ComfyUI 작업 흐름을 다시 쓰기](#comfyui) · 중국어
+- [종이 팝업북 하나를 웹 장면과 영상에 함께 쓰기](#papercraft) · 중국어
+- [영상 제작에 필요한 도구를 고르는 열 가지 후보](#media-ten) · 스페인어
+- [설명 영상과 제품 데모에 맞춰 제작 도구를 고르는 템플릿](#video-template) · 스페인어
+- [Adobe 도구를 연결하고 사진·디자인·영상 작업을 나눠 맡기기](#adobe) · 영어
 
 ---
 
@@ -114,10 +117,66 @@
 
 ---
 
+<a id="media-ten"></a>
+
+## 영상 제작에 필요한 도구를 고르는 열 가지 후보
+
+[@robiartec · X 원문](https://x.com/robiartec/status/2136507412077015433) · 2026-12-26 · TwStalker
+
+스페인어 원문 중 “Vídeos hechos con código”
+
+아래 목록을 Claude에 전달하고 만들 콘텐츠에 실제로 쓸 만한 항목을 골라 달라고 해 보자.
+
+| 작업 | 후보 |
+| --- | --- |
+| 문서와 자료 준비 | [Anthropic Skills](https://github.com/anthropics/skills)에서 기본 스킬을 찾고 [MarkItDown](https://github.com/microsoft/markitdown)으로 PDF 등 문서를 읽을 수 있게 변환한다. |
+| 영상 편집과 제작 | [HyperFrames](https://github.com/heygen-com/hyperframes)로 영상을 편집하고 [Remotion](https://github.com/remotion-dev/remotion)으로 코드에서 영상을 만든다. |
+| 움직임과 설명 | [Three.js](https://github.com/mrdoob/three.js)로 3D 장면을, [Manim](https://github.com/ManimCommunity/manim)으로 설명용 애니메이션을, [Motion](https://github.com/motiondivision/motion)으로 웹 애니메이션을 만든다. |
+| 자막과 내레이션 | [Whisper](https://github.com/openai/whisper)로 영상의 음성을 받아쓰고 [Kokoro](https://github.com/hexgrad/kokoro)로 내레이션을 합성한다. |
+| 브라우저 조작 | [Playwright](https://github.com/microsoft/playwright)로 브라우저를 실행해 웹 화면을 조작한다. |
+
+> **편집자 확인**　스킬 모음과 영상 라이브러리, 음성 모델, 브라우저 도구를 함께 소개한 글이다. 적용 방식과 실행 환경이 각각 다르다.
+
+---
+
+<a id="video-template"></a>
+
+## 설명 영상과 제품 데모에 맞춰 제작 도구를 고르는 템플릿
+
+[@fildotai · X 원문](https://x.com/fildotai/status/2115508646541168723) · 2026-10-29 · TwStalker
+
+스페인어 원문 중 “elige la herramienta según el vídeo”
+
+영상과 모션 그래픽만 담당하는 Grok 봇을 만들었다. 코드로 영상을 만든 프롬프트 약 700개에서 공통 절차를 뽑아 설명 영상, 모션 그래픽, 광고, 제품 데모, 3D 장면별로 정리했다.
+
+영상에 따라 HTML과 Canvas, SVG와 GSAP, Three.js, Remotion, Manim, FFmpeg 중 도구를 고른다. [Emil Kowalski의 스킬](https://github.com/emilkowalski/skills)로 애니메이션을 다듬고 [Earshot](https://github.com/Leonxlnx/earshot)으로 효과음을 설계하고 들어 본다.
+
+영상마다 Cursor 클라우드 에이전트를 실행해 세로형 9:16, 정사각형 1:1, 가로형 16:9 중 지정한 비율의 MP4를 얻는다. 전달 전에 결과를 검토하고 성공하거나 실패한 사례를 다음 작업 지침에 반영하도록 구성했다.
+
+> **편집자 확인**　작성자가 구성한 자동화 사례다. 연결한 두 저장소는 그중 애니메이션과 음향에 쓰이는 개별 도구다.
+
+---
+
+<a id="adobe"></a>
+
+## Adobe 도구를 연결하고 사진·디자인·영상 작업을 나눠 맡기기
+
+[@egeberkina · X 원문](https://x.com/egeberkina/status/2060416112253350081) · 2026-05-30 · Thread Reader
+
+영어 원문 중 “For this project, I tested three workflows”
+
+Claude에 Adobe 도구를 연결한 뒤 [인물 사진 보정](https://github.com/adobe/skills/blob/main/plugins/creative-cloud/adobe-for-creativity/skills/adobe-retouch-portraits/SKILL.md), [템플릿으로 디자인하기](https://github.com/adobe/skills/blob/main/plugins/creative-cloud/adobe-for-creativity/skills/adobe-design-from-template/SKILL.md), [사진과 영상 크기 조절](https://github.com/adobe/skills/blob/main/plugins/creative-cloud/adobe-for-creativity/skills/adobe-resize-photos-and-videos/SKILL.md)을 시험했다. 커넥터가 도구를 사용할 수 있게 연결하고 스킬은 각 작업의 진행 방법을 안내한다.
+
+매장 할인 행사를 알릴 인스타그램 스토리를 부탁하자 대화 안에서 여러 템플릿을 볼 수 있었다. 하나를 골라 문구와 배경색을 바꾸고 애니메이션을 추가했다. 영상은 파일을 올린 뒤 YouTube Shorts에 맞게 화면 비율을 바꿔 달라고 요청했다.
+
+> **편집자 확인**　작성자가 광고임을 밝힌 Adobe 협업 게시물이다.
+
+---
+
 ## 직접 써 볼 요청 예시
 
 아래는 이 문서를 위해 작성한 예시다.
 
 > 직접 녹화한 앱 시연으로 30초짜리 데모를 만들려고 해. 첫 화면, 핵심 조작, 결과 확인이 모두 보이도록 구간과 자막을 표로 먼저 정리해 줘. 가로와 세로 화면에서 가려질 버튼을 표시하고, 원본을 수정하거나 외부에 업로드하지 마.
 
-[전체 목차](../README.md) · [저장소별 색인](README.md)
+[전체 목차](../README.md) · [저장소별 색인](README.md) · [언어별 색인](languages.md)
